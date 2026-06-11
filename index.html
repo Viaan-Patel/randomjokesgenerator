@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>session 38</title>
+
+<style>
+button{
+    color: blueviolet;
+    background-color: wheat;
+    padding:5px;
+    border-radius:5px;
+    border:none;
+    margin-top: 40px;
+}
+h1{
+    color:turquoise;
+    font-family: arial;
+}
+div{
+    background-color: white;
+    width:60%;
+    padding:15px;
+    border-radius:5px;
+}
+body{
+    background-image: url(https://i.pinimg.com/originals/96/b5/1d/96b51d3bb8104d88b94951a74d4009dd.gif);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+</style>
+</head>
+<body>
+<center>
+<h1>Random Jokes Generator</h1>
+<div id="joke">CLICK THE BUTTON!!!</div>
+<button onclick="getRandomJokes()">Generate Joke</button>
+</center>
+<script>
+const jokes = [
+    "What do you call a magic dog? A labracadabrador.", "I named my horse Mayo.... Mayo neighs.", "What did the policeman say to his belly button? You're under a vest", "Why are skeletons so calm? Because nothing gets under their skin.", "Did you hear about the guy who stole a calendar? He got 12 months.", "What do you call a deer with no eyes? No-eye deer.",
+];
+
+function getRandomJokes(){
+let randomIndex = Math.floor(Math.random()*jokes.length);
+    document.getElementById("joke").innerHTML = jokes[randomIndex];
+
+}
+
+</script>
+</body>
+</html>
